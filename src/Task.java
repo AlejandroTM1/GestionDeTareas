@@ -10,4 +10,6 @@ public class Task {
     public void toggleCompleted() {
         this.completed = !this.completed;
     }
+
+
 }
