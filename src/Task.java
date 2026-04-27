@@ -6,4 +6,8 @@ public class Task {
         this.title = title;
         this.completed = false;
     }
+
+    public void toggleCompleted() {
+        this.completed = !this.completed;
+    }
 }
